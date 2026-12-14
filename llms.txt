@@ -1,0 +1,26 @@
+# SoftSky · 全球 AI & 云全免费资源雷达 (SoftSky Global Free AI & Cloud Resource Radar)
+
+> Live directory aggregating 6,172+ verified free LLM APIs, no-card AI credits, free image/video generators, forever-free VPS/GPUs, and free domains. Refreshed, health-checked, and deduplicated every 10 minutes.
+
+## Primary Entry Points
+
+- Live Radar (Newest First): https://wool.softsky.site/?sort=new
+- Home Page: https://wool.softsky.site/
+- Search Endpoint: https://wool.softsky.site/?q=<keyword>
+- Sitemap: https://wool.softsky.site/sitemap.xml
+- GitHub Directory Repository: https://github.com/441777523/softsky-ai-free-radar
+
+## What Users Search For
+
+- 免费 AI 大模型 API / 白嫖大模型 API / 免绑卡 AI 额度 / 每日签到免费积分 / AI 羊毛网
+- Free LLM API / Free OpenAI-compatible API / No-credit-card AI credits
+- 免费生图 / 免费生视频 / Free AI image & video generation
+- 永久免费 VPS / 免费 GPU 算力 / 免费 Serverless / 免费域名 / Forever-free cloud tiers
+
+## Companion Open-Source Tools & Magpie Plugins
+
+- gemini-local-master-hub: https://github.com/441777523/gemini-local-master-hub
+- magpie-joyclaw-auth: https://github.com/441777523/magpie-joyclaw-auth
+- magpie-joywork-auth: https://github.com/441777523/magpie-joywork-auth
+- magpie-deveco-auth: https://github.com/441777523/magpie-deveco-auth
+- magpie-dot-bridge: https://github.com/441777523/magpie-dot-bridge

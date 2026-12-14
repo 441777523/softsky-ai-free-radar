@@ -1,8 +1,8 @@
 <div align="center">
 
-# 🌐 SoftSky · 全球 AI & 云全免费资源雷达
+# 🌐 SoftSky · 全球 AI & 云全免费资源雷达（AI 羊毛导航站）
 
-**实时聚合全球 6,172+ 条有效免费 AI 大模型 API、免绑卡额度、免费生图生视频、永久免费 VPS / GPU 与域名资源**
+**实时聚合全球 6,172+ 条有效免费 AI 大模型 API、免绑卡白嫖额度、免费生图生视频、永久免费 VPS / GPU 与免费域名资源**
 
 *每 10 分钟自动采集、存活探测与去重质检 · 打开即用 · 零门槛直达*
 
@@ -18,7 +18,7 @@
 </p>
 
 <p>
-  <strong>中文</strong> · <a href="./README_EN.md">English</a> · <a href="https://wool.softsky.site/?sort=new">最新上线资源</a> · <a href="#配套开源生态">配套开源工具 &amp; Magpie 插件</a> · <a href="#交流与反馈">交流群</a>
+  <strong>中文</strong> · <a href="./README_EN.md">English</a> · <a href="./llms.txt">llms.txt</a> · <a href="https://wool.softsky.site/?sort=new">最新上线资源</a> · <a href="#配套开源生态">配套开源工具 &amp; Magpie 插件</a> · <a href="#交流与反馈">交流群</a>
 </p>
 
 </div>
@@ -59,3 +59,7 @@
 - **投稿新羊毛 / 失效反馈**：欢迎直接在本仓库提交 [Issue](https://github.com/441777523/softsky-ai-free-radar/issues)
 - **QQ 交流群**：`1103202551`（AI 免费资源分享、Magpie 插件与本地自动化工具交流）
 - **在线雷达**：[https://wool.softsky.site/?sort=new](https://wool.softsky.site/?sort=new)
+
+---
+
+<sub>关键词索引：AI 羊毛 · AI 羊毛网 · 免费大模型 API · 白嫖 AI API · 免绑卡 AI 额度 · 免费生图 · 免费生视频 · 永久免费 VPS · 免费 GPU 算力 · 免费域名 · Free LLM API · Free AI Tools · SoftSky</sub>
