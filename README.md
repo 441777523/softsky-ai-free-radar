@@ -26,6 +26,47 @@
 ---
 
 > 🚀 **在线直达**：👉 **[https://wool.softsky.site/?sort=new](https://wool.softsky.site/?sort=new)**（按最新上线排序，第一时间锁定新羊毛！）
+>
+> 🎯 **热门专题直达**：[免费大模型 API](https://wool.softsky.site/free-llm-api) · [永久免费 VPS](https://wool.softsky.site/free-vps) · [免费 GPU 算力](https://wool.softsky.site/free-gpu) · [免费 AI 生图生视频](https://wool.softsky.site/free-image-ai) · [RSS 订阅源](https://wool.softsky.site/rss.xml)
+
+## 🔥 今日最新免费羊毛速递（TOP 30，每日自动同步）
+
+<!-- LATEST_WOOL_START -->
+> 🔄 自动同步时间：`2026-12-14 20:49 (UTC+8)` ｜ 数据源：[RSS 订阅](https://wool.softsky.site/rss.xml) ｜ [查看全部 6,172+ 条最新资源 →](https://wool.softsky.site/?sort=new)
+
+| # | 分类 | 最新免费资源 | 更新时间 (UTC+8) |
+| :---: | :--- | :--- | :---: |
+| 1 | `免费API` | [Z.ai (Zhipu AI) — 免费 LLM API](https://wool.softsky.site/item/b35f0beaa180f2e51e07) | 12-14 20:42 |
+| 2 | `AI编程与IDE` | [OpenRouter — 免费 LLM API](https://wool.softsky.site/item/00f6f8918a8db2dd078e) | 12-14 20:42 |
+| 3 | `免费托管与建站` | [OrcaRouter — 免费 LLM API](https://wool.softsky.site/item/0a69f69a1d5cfb3731f0) | 12-14 20:42 |
+| 4 | `免费VPS与GPU算力` | [[HF免费在线体验 ★810] harness-hub/harness-leaderboard](https://wool.softsky.site/item/2d793adcb8958bb70be1) | 12-14 20:42 |
+| 5 | `免费VPS与GPU算力` | [[HF免费在线体验 ★1349] hugging-apps/bfs-best-face-swap](https://wool.softsky.site/item/d9fbd2ae1842ec158706) | 12-14 20:42 |
+| 6 | `免费VPS与GPU算力` | [[HF免费在线体验 ★3047] selfit-camera/Omni-Image-Editor](https://wool.softsky.site/item/30ac48d7060d7344fde9) | 12-14 20:42 |
+| 7 | `免费VPS与GPU算力` | [[HF免费在线体验 ★40] Sarvesh213/video-face-swap](https://wool.softsky.site/item/28d51cac20f788aa1e31) | 12-14 20:42 |
+| 8 | `免费VPS与GPU算力` | [[HF免费在线体验 ★20] dlouapre/pretraining-1-first-model](https://wool.softsky.site/item/3a1b6a9a1477ae3c3ffa) | 12-14 20:42 |
+| 9 | `免费VPS与GPU算力` | [[HF免费在线体验 ★237] dlouapre/looped-transformers](https://wool.softsky.site/item/ec2b838866b587392cdf) | 12-14 20:42 |
+| 10 | `免费API` | [Poe (Quora) — 免费 LLM API](https://wool.softsky.site/item/da459885985be30af75b) | 12-14 20:42 |
+| 11 | `免费语音与音乐` | [Hugging Face — 免费 AI 智能体/工具](https://wool.softsky.site/item/4a0fc94216cbf5b1414d) | 12-14 20:42 |
+| 12 | `免费语音与音乐` | [可用的国家和地区 — 免费 AI 智能体/工具](https://wool.softsky.site/item/1033e8d54a3fc135b982) | 12-14 20:42 |
+| 13 | `公益中转站` | [[公益中转站] 注册入口](https://wool.softsky.site/item/665bdd2ab5e78e1dd303) | 12-14 20:42 |
+| 14 | `免费API` | [announcement — 免费 LLM API](https://wool.softsky.site/item/5bd57053f51bdfcb20aa) | 12-14 20:42 |
+| 15 | `免费API` | [user agreement — 免费 LLM API](https://wool.softsky.site/item/2ff45e459528e5f9645b) | 12-14 20:42 |
+| 16 | `智能体与每日积分` | [GitHub Repository — 免费 AI 智能体/工具](https://wool.softsky.site/item/33abe44088e949361d01) | 12-14 20:42 |
+| 17 | `智能体与每日积分` | [Twitter thread describing the system — 免费 AI 智能体/工具](https://wool.softsky.site/item/02c18a2347ad40d6272c) | 12-14 20:42 |
+| 18 | `智能体与每日积分` | [YouTube demo — 免费 AI 智能体/工具](https://wool.softsky.site/item/b36c452b8c3831e39469) | 12-14 20:42 |
+| 19 | `公益中转站` | [Task-Driven Autonomous Agent — 免费 AI 智能体/工具](https://wool.softsky.site/item/3ef8693e2390ad8ebfe0) | 12-14 20:42 |
+| 20 | `智能体与每日积分` | [Founder's Twitter — 免费 AI 智能体/工具](https://wool.softsky.site/item/4fc3bb172b2c3ebde6a7) | 12-14 20:42 |
+| 21 | `AI编程与IDE` | [Demo Video — 免费 AI 智能体/工具](https://wool.softsky.site/item/6d5e797f14c776a13c61) | 12-14 20:42 |
+| 22 | `智能体与每日积分` | [Phind — 免费 AI 智能体/工具](https://wool.softsky.site/item/362529b1a3ef8cf1dba9) | 12-14 20:42 |
+| 23 | `智能体与每日积分` | [Agentset.ai — 免费 AI 智能体/工具](https://wool.softsky.site/item/e079303ae08f3ab7e378) | 12-14 20:42 |
+| 24 | `智能体与每日积分` | [privateGPT — 免费 AI 智能体/工具](https://wool.softsky.site/item/16468b5cfb4f1c8b4ea4) | 12-14 20:42 |
+| 25 | `智能体与每日积分` | [WebChatGPT — 免费 AI 智能体/工具](https://wool.softsky.site/item/70133c5ec716c11289d2) | 12-14 20:42 |
+| 26 | `AI编程与IDE` | [YouTube Summary with ChatGPT — 免费 AI 智能体/工具](https://wool.softsky.site/item/93391a771111b951a3fd) | 12-14 20:42 |
+| 27 | `智能体与每日积分` | [NotebookLM — 免费 AI 智能体/工具](https://wool.softsky.site/item/917fcaa9946f666c2922) | 12-14 20:42 |
+| 28 | `智能体与每日积分` | [LlamaIndex — 免费 AI 智能体/工具](https://wool.softsky.site/item/e492de1d151e930153ee) | 12-14 20:42 |
+| 29 | `智能体与每日积分` | [VoltAgent — 免费 AI 智能体/工具](https://wool.softsky.site/item/25880fa9a10dc7aceb1d) | 12-14 20:42 |
+| 30 | `智能体与每日积分` | [Hermes Agent — 免费 AI 智能体/工具](https://wool.softsky.site/item/f33d6abe5aedef996407) | 12-14 20:42 |
+<!-- LATEST_WOOL_END -->
 
 ## ✨ 核心收录板块
 
