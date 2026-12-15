@@ -2,7 +2,7 @@
 
 # 🌐 SoftSky · 全球 AI & 云全免费资源雷达（AI 羊毛导航站）
 
-**实时聚合全球 6,172+ 条有效免费 AI 大模型 API、免绑卡白嫖额度、免费生图生视频、永久免费 VPS / GPU 与免费域名资源**
+**实时聚合全球 6,300+ 条有效免费 AI 大模型 API、免绑卡白嫖额度、免费生图生视频、永久免费 VPS / GPU 与免费域名资源**
 
 *每 10 分钟自动采集、存活探测与去重质检 · 打开即用 · 零门槛直达*
 
@@ -25,9 +25,20 @@
 
 ---
 
-> 🚀 **在线直达**：👉 **[https://wool.softsky.site/?sort=new](https://wool.softsky.site/?sort=new)**（按最新上线排序，第一时间锁定新羊毛！）
->
+> [!TIP]
+> ### 🔥 在线直达：[**https://wool.softsky.site/?sort=new**](https://wool.softsky.site/?sort=new)
 > 🎯 **热门专题直达**：[免费大模型 API](https://wool.softsky.site/free-llm-api) · [永久免费 VPS](https://wool.softsky.site/free-vps) · [免费 GPU 算力](https://wool.softsky.site/free-gpu) · [免费 AI 生图生视频](https://wool.softsky.site/free-image-ai) · [RSS 订阅源](https://wool.softsky.site/rss.xml)
+>
+> 🎁 **本仓库粉丝专属福利 · 免费赠送 10 张「1 小时 VIP 体验卡」（每张可解锁 10 条会员严选，先到先得）**
+> 打开 [**wool.softsky.site**](https://wool.softsky.site/?sort=new) → 登录后点击「兑换码」输入以下任意一张即可激活（每账号限兑 1 次）：
+>
+> | # | 兑换码 | # | 兑换码 |
+> | :-: | :--- | :-: | :--- |
+> | 1 | `TRY1H-65D935-52995A` | 6 | `TRY1H-92BC7D-9F5FE8` |
+> | 2 | `TRY1H-76247C-2CE2C4` | 7 | `TRY1H-5448C4-8E2D5D` |
+> | 3 | `TRY1H-E3193F-B6257C` | 8 | `TRY1H-1AE8DD-4D34F6` |
+> | 4 | `TRY1H-D86610-9DD12B` | 9 | `TRY1H-214D5E-0886DE` |
+> | 5 | `TRY1H-579C16-74D5FA` | 10 | `TRY1H-D5025F-258BE0` |
 
 ## 🔥 今日最新免费羊毛速递（TOP 30，每日自动同步）
 
