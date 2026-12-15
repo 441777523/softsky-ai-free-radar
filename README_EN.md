@@ -2,7 +2,7 @@
 
 # 🌐 SoftSky · Global Free AI & Cloud Resource Radar
 
-**Live directory of 6,172+ verified free LLM APIs, no-card credits, free image/video generators, forever-free VPS/GPUs & domains**
+**Live directory of 6,300+ verified free LLM APIs, no-card credits, free image/video generators, forever-free VPS/GPUs & domains**
 
 *Auto-updated, health-checked & deduplicated every 10 minutes*
 
@@ -21,7 +21,18 @@
 
 ---
 
-> 🚀 **Live Website**: 👉 **[https://wool.softsky.site/?sort=new](https://wool.softsky.site/?sort=new)**
+> [!TIP]
+> ### 🔥 Live Website: [**https://wool.softsky.site/?sort=new**](https://wool.softsky.site/?sort=new)
+> 🎁 **Repo Bonus · 10 Free 1-Hour VIP Trial Codes (10 VIP unlocks each, first come first served)**
+> Visit [**wool.softsky.site**](https://wool.softsky.site/?sort=new) → Sign in → Redeem any code below (1 per account):
+>
+> | # | Code | # | Code |
+> | :-: | :--- | :-: | :--- |
+> | 1 | `TRY1H-65D935-52995A` | 6 | `TRY1H-92BC7D-9F5FE8` |
+> | 2 | `TRY1H-76247C-2CE2C4` | 7 | `TRY1H-5448C4-8E2D5D` |
+> | 3 | `TRY1H-E3193F-B6257C` | 8 | `TRY1H-1AE8DD-4D34F6` |
+> | 4 | `TRY1H-D86610-9DD12B` | 9 | `TRY1H-214D5E-0886DE` |
+> | 5 | `TRY1H-579C16-74D5FA` | 10 | `TRY1H-D5025F-258BE0` |
 
 ## ✨ What's Indexed
 
