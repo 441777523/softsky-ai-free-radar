@@ -43,40 +43,40 @@
 ## 🔥 今日最新免费羊毛速递（TOP 30，每日自动同步）
 
 <!-- LATEST_WOOL_START -->
-> 🔄 自动同步时间：`2026-12-16 04:00 (UTC+8)` ｜ 数据源：[RSS 订阅](https://wool.softsky.site/rss.xml) ｜ [查看全部 6,172+ 条最新资源 →](https://wool.softsky.site/?sort=new)
+> 🔄 自动同步时间：`2026-12-16 20:05 (UTC+8)` ｜ 数据源：[RSS 订阅](https://wool.softsky.site/rss.xml) ｜ [查看全部 6,172+ 条最新资源 →](https://wool.softsky.site/?sort=new)
 
 | # | 分类 | 最新免费资源 | 更新时间 (UTC+8) |
 | :---: | :--- | :--- | :---: |
-| 1 | `免费邮箱与通信` | [Cloudflare Email Routing 永久免费无限自定义域名邮箱转发](https://wool.softsky.site/item/ec96732720f7737b6c0e) | 12-16 00:08 |
-| 2 | `免费邮箱与通信` | [Firsty Free 全球永久免费基础流量 eSIM（覆盖 160+ 国/地区）](https://wool.softsky.site/item/45a967616f48ef987b30) | 12-16 00:08 |
-| 3 | `免费邮箱与通信` | [Roamless 全球通用 eSIM：新用户注册送免费流量额度（永不过期）](https://wool.softsky.site/item/5bde3526816e62de537f) | 12-16 00:08 |
-| 4 | `生活福利与领券会员` | [Revolut 免费标准账户 + 无限免费一次性虚拟卡（防试用反撸神器）](https://wool.softsky.site/item/a219e7b7d0615d5d30b4) | 12-16 00:08 |
-| 5 | `免费邮箱与通信` | [Addy.io (AnonAddy) 开源免费无限匿名邮箱别名转发](https://wool.softsky.site/item/e6fe56fac40a247d4e5f) | 12-16 00:08 |
-| 6 | `生活福利与领券会员` | [Wise 免费多币种账户与免费虚拟卡（支持随时生成一次性虚拟卡）](https://wool.softsky.site/item/ef766bba18da730b4a8e) | 12-16 00:08 |
-| 7 | `免费邮箱与通信` | [DuckDuckGo Email Protection 无限免费 @duck.com 隐私转发邮箱](https://wool.softsky.site/item/52da5d762e8488a49e88) | 12-16 00:08 |
-| 8 | `免费邮箱与通信` | [Quackr 免费临时手机号接码（支持美/英/德/法等 20+ 国）](https://wool.softsky.site/item/78d6db2ed0b106503b5c) | 12-16 00:08 |
-| 9 | `免费邮箱与通信` | [OnlineSim 免费公共接码号码池（俄/英/美/荷/德实时更新）](https://wool.softsky.site/item/e01fc761d88f665dc2c8) | 12-16 00:08 |
-| 10 | `免费邮箱与通信` | [Receive-SMS-Free 全球免费接码号码库（含欧洲/北美多国）](https://wool.softsky.site/item/1c4e2b68208ea4215a7e) | 12-16 00:08 |
-| 11 | `免费邮箱与通信` | [Google Voice 永久免费美国虚拟手机号（可收短信/接打电话）](https://wool.softsky.site/item/2dba9e5fbf786f80da8a) | 12-16 00:08 |
-| 12 | `免费邮箱与通信` | [Talkatone 免费美国实体感虚拟手机号（支持收多数验证码）](https://wool.softsky.site/item/23be82a1e8568f349cdd) | 12-16 00:08 |
-| 13 | `免费邮箱与通信` | [Eskimo 全球 eSIM：新用户免费领 500MB 两年有效期国际流量](https://wool.softsky.site/item/08ef4d45aebe73bd4d20) | 12-16 00:08 |
-| 14 | `免费邮箱与通信` | [Giffgaff 英国实体 SIM 卡：免费邮寄全球 + 0 月租永久免费收短信](https://wool.softsky.site/item/6169bbc94253c388d49b) | 12-16 00:08 |
-| 15 | `免费邮箱与通信` | [Mail.tm / Guerrilla Mail 永久免费临时邮箱（带开放 API）](https://wool.softsky.site/item/daffab48b9c6d47c4d74) | 12-16 00:08 |
-| 16 | `免费邮箱与通信` | [Receive-SMSS 全球免费在线接码平台（美/英/加/欧多国号码免注册）](https://wool.softsky.site/item/5ad72c5d69d9944c52b6) | 12-16 00:08 |
-| 17 | `免费邮箱与通信` | [SMS24 全球多国免费在线接码与虚拟手机号列表](https://wool.softsky.site/item/2702a88c6976c740c696) | 12-16 00:08 |
-| 18 | `免费邮箱与通信` | [Temp-Number 免费一次性虚拟号在线接码](https://wool.softsky.site/item/dd1222b903a3445d3456) | 12-16 00:08 |
-| 19 | `免费邮箱与通信` | [Anonymsms 匿名免费在线收短信平台（美/英/芬兰/波兰）](https://wool.softsky.site/item/bbfe83cb31c7e14a8bae) | 12-16 00:08 |
-| 20 | `免费邮箱与通信` | [云短信 (yunduanxin.net) 免费中美英港在线接码平台](https://wool.softsky.site/item/f51996d7c7661008c4c4) | 12-16 00:08 |
-| 21 | `免费邮箱与通信` | [TextNow 免费美国/加拿大虚拟手机号（App/网页免费收发短信）](https://wool.softsky.site/item/78588a7ced0c375b5852) | 12-16 00:08 |
-| 22 | `生活福利与领券会员` | [Bybit Card 免费虚拟万事达卡（0 开卡费 + 0 年费 + 支持 Apple/Google Pay）](https://wool.softsky.site/item/b969f11b28d4bc99bc8e) | 12-16 00:08 |
-| 23 | `生活福利与领券会员` | [iFAST Global Bank 英国奕丰银行：0 管理费免费开户 + 多币种账户](https://wool.softsky.site/item/dc444cd59ad09af85b00) | 12-16 00:08 |
-| 24 | `生活福利与领券会员` | [RedotPay 虚拟卡（活动/邀请链接领 $5 赠金抵扣开卡费）](https://wool.softsky.site/item/9a412331be6ed9e5998f) | 12-16 00:08 |
-| 25 | `生活福利与领券会员` | [PokePay / Infini 虚拟卡：活动期 0 开卡费免月费 U 卡/虚拟信用卡](https://wool.softsky.site/item/a41a554d18ee67db6248) | 12-16 00:08 |
-| 26 | `生活福利与领券会员` | [Realtek Audio Control - Free download and install on Windows ...](https://wool.softsky.site/item/74c2ab74385a02c45f7a) | 12-16 00:08 |
-| 27 | `生活福利与领券会员` | [Universal Guide: Free Download Realtek Audio Console on Win](https://wool.softsky.site/item/5984acea188bf30ae303) | 12-16 00:08 |
-| 28 | `生活福利与领券会员` | [Best Crypto Cards (Credit, Debit & Prepaid) in 2026 - CoinGape](https://wool.softsky.site/item/e91f6c6fd9d9c8a9afc4) | 12-16 00:08 |
-| 29 | `生活福利与领券会员` | [Best prepaid credit cards in the Netherlands for 2026 - DutchReview](https://wool.softsky.site/item/5699bb06e8b217c26f40) | 12-16 00:08 |
-| 30 | `免费邮箱与通信` | [下载和安装 Google Chrome - Android 手机和平板电脑 - Google Chrome帮助](https://wool.softsky.site/item/4b75ae78066deb4f2680) | 12-16 00:08 |
+| 1 | `智能体与每日积分` | [[开发者/学生免费] Shodan — [FREE / CREDIT] - Free upgrade (normally 49$) to](https://wool.softsky.site/item/3b72cb06f0e5d952ee36) | 12-16 18:06 |
+| 2 | `AI编程与IDE` | [[开发者/学生免费] CARTO — [FREE / DISCOUNT] - Free account upgrades with i](https://wool.softsky.site/item/e1a85709396b2c214c03) | 12-16 18:06 |
+| 3 | `AI编程与IDE` | [[开发者/学生免费] Student AI Deals — [FREE] - A verified list of AI tools and c](https://wool.softsky.site/item/da02f20e2af7842f32a4) | 12-16 18:06 |
+| 4 | `AI编程与IDE` | [[开发者/学生免费] StudentStack — [FREE] - A dated tracker of student discounts ](https://wool.softsky.site/item/f835b4c669b0957970ed) | 12-16 18:06 |
+| 5 | `AI编程与IDE` | [[开发者/学生免费] Student Offers — [FREE] - An international list of student di](https://wool.softsky.site/item/c16e5d4893eaf7b7b20c) | 12-16 18:06 |
+| 6 | `免费游戏与喜加一` | [[免费领取] Untrusted 10K Credits Key Giveaway](https://wool.softsky.site/item/c29a149ff3ae0749c9b3) | 12-16 18:06 |
+| 7 | `AI编程与IDE` | [[开发者/学生免费] ConfigCat — [FREE] - Learn feature flags with the industry l](https://wool.softsky.site/item/e014b29c03970cb1be12) | 12-16 18:06 |
+| 8 | `免费VPS与GPU算力` | [[HF免费在线体验 ★1372] hugging-apps/bfs-best-face-swap](https://wool.softsky.site/item/ddb640bcdc6a836774c7) | 12-16 18:06 |
+| 9 | `免费VPS与GPU算力` | [[HF免费在线体验 ★337] Daankular/qwen-image-2.1-uncensored-aio-loras](https://wool.softsky.site/item/2398d1e634be224b99e4) | 12-16 18:06 |
+| 10 | `智能体与每日积分` | [[HF免费在线体验 ★82] rjwittams/earshot](https://wool.softsky.site/item/f9d3413a6665b6ecc37a) | 12-16 18:06 |
+| 11 | `生图与生视频` | [[HF免费在线体验 ★56] Ridinthatjawn/Wan2.2I2V14BCustomLora](https://wool.softsky.site/item/b88a6d6c5beeb9cf9b08) | 12-16 18:06 |
+| 12 | `智能体与每日积分` | [[HF免费在线体验 ★110] joelniklaus/harness-optimization](https://wool.softsky.site/item/970bcd9e14e0d8c880a7) | 12-16 18:06 |
+| 13 | `智能体与每日积分` | [[HF免费在线体验 ★29] Poij3012/Myspace](https://wool.softsky.site/item/0c2d77ee24ead4b333c1) | 12-16 18:06 |
+| 14 | `免费VPS与GPU算力` | [[开发者/学生免费] Simafri VPS for Students — [FREE] - Free VPS (1 vCPU, 2 GB RA](https://wool.softsky.site/item/76660df17f3d76f5a539) | 12-16 18:06 |
+| 15 | `AI编程与IDE` | [[开发者/学生免费] Transloadit — [FREE] - A versatile uploading & encoding API t](https://wool.softsky.site/item/7249601665692e7122a6) | 12-16 18:06 |
+| 16 | `AI编程与IDE` | [[开发者/学生免费] Crawlbase — [FREE / CREDIT] Crawlbase, a web scraping and we](https://wool.softsky.site/item/acd38091d0c39cd6bcb8) | 12-16 18:06 |
+| 17 | `AI编程与IDE` | [[开发者/学生免费] Shapr3D — [FREE] - Create manufacturing-ready models true](https://wool.softsky.site/item/eda89f39a3b2af6fc0bf) | 12-16 18:06 |
+| 18 | `生活福利与领券会员` | [MAC系统 DeepSeek 模型训练调试完全指南-百度开发者中心](https://wool.softsky.site/item/5d991ce032a5a29882d5) | 12-16 18:06 |
+| 19 | `生活福利与领券会员` | [IP查询 - 本机IP地址查询、我的IP地址，输入IP或域名查归属 ...](https://wool.softsky.site/item/b2555f03d90a6e22c79d) | 12-16 18:06 |
+| 20 | `AI编程与IDE` | [[开发者/学生免费] Bitbucket — [FREE] - Free unlimited public and private repos](https://wool.softsky.site/item/b0f4cada2f03c436c6f1) | 12-16 18:06 |
+| 21 | `AI编程与IDE` | [[开发者/学生免费] JetBrains IDE pack — [FREE] - Free professional developer IDE](https://wool.softsky.site/item/b8dd9ff95451a797464f) | 12-16 18:06 |
+| 22 | `AI编程与IDE` | [[开发者/学生免费] Visual Studio Community 2022 — [FREE] - IDE for C#, Javascrip](https://wool.softsky.site/item/941b279c3ef9672e79ba) | 12-16 18:06 |
+| 23 | `AI编程与IDE` | [[开发者/学生免费] Bootstrap Studio — [FREE] - IDE that creates responsive websi](https://wool.softsky.site/item/6042dd538b15d78e8457) | 12-16 18:06 |
+| 24 | `AI编程与IDE` | [[开发者/学生免费] GitHub Codespaces — [FREE] - An online IDE for GitHub that pr](https://wool.softsky.site/item/c58cce24938d775af49a) | 12-16 18:06 |
+| 25 | `AI编程与IDE` | [[开发者/学生免费] SQLGate — [FREE] - Simple but powerful IDE for multiple SQ](https://wool.softsky.site/item/e59a38c6950ec5ca36c4) | 12-16 18:06 |
+| 26 | `AI编程与IDE` | [[开发者/学生免费] itemis CREATE(formerly Yakindu) — [FREE] - An integrated mode](https://wool.softsky.site/item/6e8698e0713d487e4d92) | 12-16 18:06 |
+| 27 | `AI编程与IDE` | [[开发者/学生免费] Seqora — [FREE] - Desktop database client for PostgreSQL,](https://wool.softsky.site/item/e911368c14a90f72220b) | 12-16 18:06 |
+| 28 | `AI编程与IDE` | [[开发者/学生免费] Tower — [FREE] - Tower for Students provides free access](https://wool.softsky.site/item/d334421089df513464e1) | 12-16 18:06 |
+| 29 | `AI编程与IDE` | [[开发者/学生免费] GitKraken — [FREE] - Pro version of the GitKraken Client. Si](https://wool.softsky.site/item/41669e7d41d855c1f0c5) | 12-16 18:06 |
+| 30 | `AI编程与IDE` | [[开发者/学生免费] Sentry — [FREE] - Open-source error tracking that helps d](https://wool.softsky.site/item/54f5fc0a4cddd4b8bf6a) | 12-16 18:06 |
 <!-- LATEST_WOOL_END -->
 
 ## ✨ 核心收录板块
