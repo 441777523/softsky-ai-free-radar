@@ -43,7 +43,7 @@
 ## 🔥 今日最新免费羊毛速递（TOP 30，每日自动同步）
 
 <!-- LATEST_WOOL_START -->
-> 🔄 自动同步时间：`2026-12-17 14:53 (UTC+8)` ｜ 数据源：[RSS 订阅](https://wool.softsky.site/rss.xml) ｜ [查看全部 6,172+ 条最新资源 →](https://wool.softsky.site/?sort=new)
+> 🔄 自动同步时间：`2026-12-18 14:16 (UTC+8)` ｜ 数据源：[RSS 订阅](https://wool.softsky.site/rss.xml) ｜ [查看全部 6,172+ 条最新资源 →](https://wool.softsky.site/?sort=new)
 
 | # | 分类 | 最新免费资源 | 更新时间 (UTC+8) |
 | :---: | :--- | :--- | :---: |
