@@ -2,7 +2,7 @@
 
 # 🌐 SoftSky · Global Free AI & Cloud Resource Radar
 
-**Live directory of 6,300+ verified free LLM APIs, no-card credits, free image/video generators, forever-free VPS/GPUs & domains**
+**Live directory of 19,200+ verified free LLM APIs, no-card credits, free image/video generators, forever-free VPS/GPUs & domains**
 
 *Auto-updated, health-checked & deduplicated every 10 minutes*
 
@@ -11,7 +11,7 @@
 </p>
 
 <p>
-  <a href="https://wool.softsky.site/?sort=new"><img src="https://img.shields.io/badge/Live%20Resources-6172%2B%20Verified-16a34a?style=flat-square" alt="6172+ Verified" /></a>
+  <a href="https://wool.softsky.site/?sort=new"><img src="https://img.shields.io/badge/Live%20Resources-19200%2B%20Verified-16a34a?style=flat-square" alt="19,200+ Verified" /></a>
   <img src="https://img.shields.io/badge/Auto%20Refresh-Every%2010%20Min-0ea5e9?style=flat-square" alt="Every 10 Min" />
   <a href="./README.md"><img src="https://img.shields.io/badge/Docs-%E4%B8%AD%E6%96%87-6366f1?style=flat-square" alt="中文文档" /></a>
   <a href="#community--feedback"><img src="https://img.shields.io/badge/QQ%20Group-1103202551-12B7F5?style=flat-square&logo=tencentqq&logoColor=white" alt="QQ Group 1103202551" /></a>

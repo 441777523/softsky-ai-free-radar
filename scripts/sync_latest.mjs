@@ -73,7 +73,7 @@ async function main() {
   const nowBj = new Date(Date.now() + 8 * 3600 * 1000).toISOString().slice(0, 16).replace("T", " ")
   const lines = [
     START_MARKER,
-    `> 🔄 自动同步时间：\`${nowBj} (UTC+8)\` ｜ 数据源：[RSS 订阅](https://wool.softsky.site/rss.xml) ｜ [查看全部 6,172+ 条最新资源 →](https://wool.softsky.site/?sort=new)`,
+    `> 🔄 自动同步时间：\`${nowBj} (UTC+8)\` ｜ 数据源：[RSS 订阅](https://wool.softsky.site/rss.xml) ｜ [查看全部 19,200+ 条最新资源 →](https://wool.softsky.site/?sort=new)`,
     "",
     "| # | 分类 | 最新免费资源 | 更新时间 (UTC+8) |",
     "| :---: | :--- | :--- | :---: |",

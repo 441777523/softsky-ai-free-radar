@@ -1,6 +1,6 @@
 # SoftSky · 全球 AI & 云全免费资源雷达 (SoftSky Global Free AI & Cloud Resource Radar)
 
-> Live directory aggregating 6,172+ verified free LLM APIs, no-card AI credits, free image/video generators, forever-free VPS/GPUs, and free domains. Refreshed, health-checked, and deduplicated every 10 minutes.
+> Live directory aggregating 19,200+ verified free LLM APIs, no-card AI credits, free image/video generators, forever-free VPS/GPUs, and free domains. Refreshed, health-checked, and deduplicated every 10 minutes.
 
 ## Primary Entry Points
 

@@ -2,7 +2,7 @@
 
 # 🌐 SoftSky · 全球 AI & 云全免费资源雷达（AI 羊毛导航站）
 
-**实时聚合全球 6,300+ 条有效免费 AI 大模型 API、免绑卡白嫖额度、免费生图生视频、永久免费 VPS / GPU 与免费域名资源**
+**实时聚合全球 19,200+ 条有效免费 AI 大模型 API、免绑卡白嫖额度、免费生图生视频、永久免费 VPS / GPU 与免费域名资源**
 
 *每 10 分钟自动采集、存活探测与去重质检 · 打开即用 · 零门槛直达*
 
@@ -11,7 +11,7 @@
 </p>
 
 <p>
-  <a href="https://wool.softsky.site/?sort=new"><img src="https://img.shields.io/badge/Live%20Resources-6172%2B%20Verified-16a34a?style=flat-square" alt="6172+ 有效资源" /></a>
+  <a href="https://wool.softsky.site/?sort=new"><img src="https://img.shields.io/badge/Live%20Resources-19200%2B%20Verified-16a34a?style=flat-square" alt="19,200+ 有效资源" /></a>
   <img src="https://img.shields.io/badge/Auto%20Refresh-Every%2010%20Min-0ea5e9?style=flat-square" alt="每10分钟自动更新" />
   <a href="./README_EN.md"><img src="https://img.shields.io/badge/Docs-English-6366f1?style=flat-square" alt="English" /></a>
   <a href="#交流与反馈"><img src="https://img.shields.io/badge/QQ%E4%BA%A4%E6%B5%81%E7%BE%A4-1103202551-12B7F5?style=flat-square&logo=tencentqq&logoColor=white" alt="QQ 交流群 1103202551" /></a>
@@ -43,7 +43,7 @@
 ## 🔥 今日最新免费羊毛速递（TOP 30，每日自动同步）
 
 <!-- LATEST_WOOL_START -->
-> 🔄 自动同步时间：`2026-12-18 14:16 (UTC+8)` ｜ 数据源：[RSS 订阅](https://wool.softsky.site/rss.xml) ｜ [查看全部 6,172+ 条最新资源 →](https://wool.softsky.site/?sort=new)
+> 🔄 自动同步时间：`2026-12-18 14:16 (UTC+8)` ｜ 数据源：[RSS 订阅](https://wool.softsky.site/rss.xml) ｜ [查看全部 19,200+ 条最新资源 →](https://wool.softsky.site/?sort=new)
 
 | # | 分类 | 最新免费资源 | 更新时间 (UTC+8) |
 | :---: | :--- | :--- | :---: |
