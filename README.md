@@ -43,40 +43,40 @@
 ## 🔥 今日最新免费羊毛速递（TOP 30，每日自动同步）
 
 <!-- LATEST_WOOL_START -->
-> 🔄 自动同步时间：`2026-12-18 19:44 (UTC+8)` ｜ 数据源：[RSS 订阅](https://wool.softsky.site/rss.xml) ｜ [查看全部 19,200+ 条最新资源 →](https://wool.softsky.site/?sort=new)
+> 🔄 自动同步时间：`2026-12-19 13:55 (UTC+8)` ｜ 数据源：[RSS 订阅](https://wool.softsky.site/rss.xml) ｜ [查看全部 19,200+ 条最新资源 →](https://wool.softsky.site/?sort=new)
 
 | # | 分类 | 最新免费资源 | 更新时间 (UTC+8) |
 | :---: | :--- | :--- | :---: |
-| 1 | `智能体与每日积分` | [iOfficeAI/OfficeCLI](https://wool.softsky.site/item/12d3ef68a094e724a44a) | 12-18 19:43 |
-| 2 | `智能体与每日积分` | [enescingoz/awesome-n8n-模板](https://wool.softsky.site/item/fb3886b67d04987d0a62) | 12-18 19:43 |
-| 3 | `智能体与每日积分` | [开放式迷你/开放式迷你](https://wool.softsky.site/item/119ece480095e8acdcca) | 12-18 19:43 |
-| 4 | `AI编程与IDE` | [朱利叶斯布鲁西/穴居人](https://wool.softsky.site/item/ce98d0ab8f9a8a405c49) | 12-18 19:43 |
-| 5 | `AI编程与IDE` | [headroomlabs-ai/headroom](https://wool.softsky.site/item/9a75aafc0f232f11cd05) | 12-18 19:43 |
-| 6 | `AI编程与IDE` | [can1357/oh-my-pi](https://wool.softsky.site/item/da7c582ec8421efecbc5) | 12-18 19:43 |
-| 7 | `AI编程与IDE` | [ParadevAI/Paradev](https://wool.softsky.site/item/70ae0bbf7c7d5dbac446) | 12-18 19:43 |
-| 8 | `AI编程与IDE` | [l0ng-ai/openidea](https://wool.softsky.site/item/680f50e02f7bdf481ca1) | 12-18 19:43 |
-| 9 | `AI编程与IDE` | [stagewise-io/stagewise](https://wool.softsky.site/item/8268539688141e9d52d3) | 12-18 19:43 |
-| 10 | `AI编程与IDE` | [kodu-ai/克劳德编码器](https://wool.softsky.site/item/e2c46dac86248b613dd4) | 12-18 19:43 |
-| 11 | `智能体与每日积分` | [zylon-ai/私人-gpt](https://wool.softsky.site/item/51f34e4c0e8c209ff227) | 12-18 19:43 |
-| 12 | `智能体与每日积分` | [t8y2/dbx](https://wool.softsky.site/item/d41117b8d3577548b41a) | 12-18 19:43 |
-| 13 | `智能体与每日积分` | [活动件/活动件](https://wool.softsky.site/item/51d69abcea2911d48677) | 12-18 19:43 |
-| 14 | `智能体与每日积分` | [周小卡/autoclip](https://wool.softsky.site/item/f991dd82d59c081ef5cd) | 12-18 19:43 |
-| 15 | `智能体与每日积分` | [Evil0ctal/抖音TikTok下载API](https://wool.softsky.site/item/007c389e3733e02106c9) | 12-18 19:43 |
-| 16 | `智能体与每日积分` | [googleapis/mcp-工具箱](https://wool.softsky.site/item/71550e269ce6ef5e9d10) | 12-18 19:43 |
-| 17 | `智能体与每日积分` | [喜欢迷航/TREK](https://wool.softsky.site/item/60c083a6a5d475270851) | 12-18 19:43 |
-| 18 | `智能体与每日积分` | [budtmo/docker-android](https://wool.softsky.site/item/0489a4b6235a5c3ae4c9) | 12-18 19:43 |
-| 19 | `智能体与每日积分` | [卡斯多尔](https://wool.softsky.site/item/57ddfa76c5fc40461be7) | 12-18 19:43 |
-| 20 | `AI编程与IDE` | [0x4m4/hexstrike-ai](https://wool.softsky.site/item/519ff9d3faffb4888b2c) | 12-18 19:43 |
-| 21 | `智能体与每日积分` | [模型上下文协议/typescript-sdk](https://wool.softsky.site/item/f06414b510f8a2764bfa) | 12-18 19:43 |
-| 22 | `智能体与每日积分` | [CCFOS/南丁格尔](https://wool.softsky.site/item/68d13328cd49171144cf) | 12-18 19:43 |
-| 23 | `智能体与每日积分` | [hangwin/mcp-chrome](https://wool.softsky.site/item/67d55e9cf8fe203b0189) | 12-18 19:43 |
-| 24 | `智能体与每日积分` | [模型上下文协议/检查器](https://wool.softsky.site/item/03983e0a9fb4fbb161bd) | 12-18 19:43 |
-| 25 | `智能体与每日积分` | [mcp 使用](https://wool.softsky.site/item/7ab959a2dc08539ab8b0) | 12-18 19:43 |
-| 26 | `智能体与每日积分` | [不知道为什么-er/DesktopCommanderMCP](https://wool.softsky.site/item/19a9f1a21a6029e42cff) | 12-18 19:43 |
-| 27 | `智能体与每日积分` | [齐百河](https://wool.softsky.site/item/e8bb9b5c5c77cf7ddd42) | 12-18 19:43 |
-| 28 | `智能体与每日积分` | [gosom/google-maps-scraper](https://wool.softsky.site/item/f7f5ce3987fcccb7eccf) | 12-18 19:43 |
-| 29 | `AI编程与IDE` | [绅士编程/印迹](https://wool.softsky.site/item/4df98ceb877102561fa8) | 12-18 19:43 |
-| 30 | `智能体与每日积分` | [伊多萨尔/git-mcp](https://wool.softsky.site/item/8aee5c5906c429f7238d) | 12-18 19:43 |
+| 1 | `智能体与每日积分` | [iOfficeAI/OfficeCLI](https://wool.softsky.site/item/12d3ef68a094e724a44a) | 12-19 13:50 |
+| 2 | `智能体与每日积分` | [enescingoz/awesome-n8n-模板](https://wool.softsky.site/item/fb3886b67d04987d0a62) | 12-19 13:50 |
+| 3 | `智能体与每日积分` | [开放式迷你/开放式迷你](https://wool.softsky.site/item/119ece480095e8acdcca) | 12-19 13:50 |
+| 4 | `AI编程与IDE` | [朱利叶斯布鲁西/穴居人](https://wool.softsky.site/item/ce98d0ab8f9a8a405c49) | 12-19 13:50 |
+| 5 | `AI编程与IDE` | [headroomlabs-ai/headroom](https://wool.softsky.site/item/9a75aafc0f232f11cd05) | 12-19 13:50 |
+| 6 | `AI编程与IDE` | [can1357/oh-my-pi](https://wool.softsky.site/item/da7c582ec8421efecbc5) | 12-19 13:50 |
+| 7 | `AI编程与IDE` | [ParadevAI/Paradev](https://wool.softsky.site/item/70ae0bbf7c7d5dbac446) | 12-19 13:50 |
+| 8 | `AI编程与IDE` | [l0ng-ai/openidea](https://wool.softsky.site/item/680f50e02f7bdf481ca1) | 12-19 13:50 |
+| 9 | `AI编程与IDE` | [stagewise-io/stagewise](https://wool.softsky.site/item/8268539688141e9d52d3) | 12-19 13:50 |
+| 10 | `AI编程与IDE` | [kodu-ai/克劳德编码器](https://wool.softsky.site/item/e2c46dac86248b613dd4) | 12-19 13:50 |
+| 11 | `智能体与每日积分` | [zylon-ai/私人-gpt](https://wool.softsky.site/item/51f34e4c0e8c209ff227) | 12-19 13:50 |
+| 12 | `智能体与每日积分` | [t8y2/dbx](https://wool.softsky.site/item/d41117b8d3577548b41a) | 12-19 13:50 |
+| 13 | `智能体与每日积分` | [活动件/活动件](https://wool.softsky.site/item/51d69abcea2911d48677) | 12-19 13:50 |
+| 14 | `智能体与每日积分` | [周小卡/autoclip](https://wool.softsky.site/item/f991dd82d59c081ef5cd) | 12-19 13:50 |
+| 15 | `智能体与每日积分` | [Evil0ctal/抖音TikTok下载API](https://wool.softsky.site/item/007c389e3733e02106c9) | 12-19 13:50 |
+| 16 | `智能体与每日积分` | [googleapis/mcp-工具箱](https://wool.softsky.site/item/71550e269ce6ef5e9d10) | 12-19 13:50 |
+| 17 | `智能体与每日积分` | [喜欢迷航/TREK](https://wool.softsky.site/item/60c083a6a5d475270851) | 12-19 13:50 |
+| 18 | `智能体与每日积分` | [budtmo/docker-android](https://wool.softsky.site/item/0489a4b6235a5c3ae4c9) | 12-19 13:50 |
+| 19 | `智能体与每日积分` | [卡斯多尔](https://wool.softsky.site/item/57ddfa76c5fc40461be7) | 12-19 13:50 |
+| 20 | `AI编程与IDE` | [0x4m4/hexstrike-ai](https://wool.softsky.site/item/519ff9d3faffb4888b2c) | 12-19 13:50 |
+| 21 | `智能体与每日积分` | [模型上下文协议/typescript-sdk](https://wool.softsky.site/item/f06414b510f8a2764bfa) | 12-19 13:50 |
+| 22 | `智能体与每日积分` | [CCFOS/南丁格尔](https://wool.softsky.site/item/68d13328cd49171144cf) | 12-19 13:50 |
+| 23 | `智能体与每日积分` | [hangwin/mcp-chrome](https://wool.softsky.site/item/67d55e9cf8fe203b0189) | 12-19 13:50 |
+| 24 | `智能体与每日积分` | [模型上下文协议/检查器](https://wool.softsky.site/item/03983e0a9fb4fbb161bd) | 12-19 13:50 |
+| 25 | `智能体与每日积分` | [mcp 使用](https://wool.softsky.site/item/7ab959a2dc08539ab8b0) | 12-19 13:50 |
+| 26 | `智能体与每日积分` | [不知道为什么-er/DesktopCommanderMCP](https://wool.softsky.site/item/19a9f1a21a6029e42cff) | 12-19 13:50 |
+| 27 | `智能体与每日积分` | [齐百河](https://wool.softsky.site/item/e8bb9b5c5c77cf7ddd42) | 12-19 13:50 |
+| 28 | `智能体与每日积分` | [gosom/google-maps-scraper](https://wool.softsky.site/item/f7f5ce3987fcccb7eccf) | 12-19 13:50 |
+| 29 | `AI编程与IDE` | [绅士编程/印迹](https://wool.softsky.site/item/4df98ceb877102561fa8) | 12-19 13:50 |
+| 30 | `智能体与每日积分` | [伊多萨尔/git-mcp](https://wool.softsky.site/item/8aee5c5906c429f7238d) | 12-19 13:50 |
 <!-- LATEST_WOOL_END -->
 
 ## ✨ 核心收录板块
